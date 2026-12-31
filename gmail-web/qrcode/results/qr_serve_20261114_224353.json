@@ -1,0 +1,44 @@
+{
+  "mode": "serve",
+  "started_at": "2026-11-14T22:43:53+08:00",
+  "url": "http://192.168.1.134:8000/",
+  "name": "王震皓",
+  "student_id": "0146C203",
+  "qr_image": "C:\\Users\\王\\Documents\\League of Learning\\gmail-web\\qrcode\\qr_site.png",
+  "qr_version": 2,
+  "qr_module_count": 25,
+  "qr_error_level": "M",
+  "qr_pixels": "330x380",
+  "qr_file_size": 1864,
+  "events": [
+    {
+      "time": "2026-11-14T22:46:02+08:00",
+      "event": "page_view",
+      "ip": "192.168.1.134",
+      "user_agent": "Python-urllib/3.11",
+      "visitor": ""
+    },
+    {
+      "time": "2026-11-14T22:47:40+08:00",
+      "event": "page_view",
+      "ip": "192.168.1.188",
+      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1",
+      "visitor": ""
+    },
+    {
+      "time": "2026-11-14T22:47:49+08:00",
+      "event": "checkin",
+      "ip": "192.168.1.188",
+      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1",
+      "visitor": "簽到"
+    },
+    {
+      "time": "2026-11-14T22:49:47+08:00",
+      "event": "page_view",
+      "ip": "192.168.1.148",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "visitor": ""
+    }
+  ],
+  "finished_at": "2026-11-14T22:49:47+08:00"
+}

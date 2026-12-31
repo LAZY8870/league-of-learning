@@ -1,0 +1,56 @@
+{
+  "mode": "compare",
+  "started_at": "2026-11-13T04:50:18+08:00",
+  "url": "https://lazy8870.github.io/-/qrcode/",
+  "comparison": [
+    {
+      "version": 3,
+      "module_count": 29,
+      "error_level": "L",
+      "pixels": "370x370",
+      "url": "https://lazy8870.github.io/-/qrcode/",
+      "output": "C:\\Users\\王\\Documents\\League of Learning\\gmail-web\\qrcode\\examples\\levels\\qr_L.png",
+      "file_size": 1843,
+      "decoded_content": "https://lazy8870.github.io/-/qrcode/",
+      "verified": true,
+      "level": "L"
+    },
+    {
+      "version": 3,
+      "module_count": 29,
+      "error_level": "M",
+      "pixels": "370x370",
+      "url": "https://lazy8870.github.io/-/qrcode/",
+      "output": "C:\\Users\\王\\Documents\\League of Learning\\gmail-web\\qrcode\\examples\\levels\\qr_M.png",
+      "file_size": 1866,
+      "decoded_content": "https://lazy8870.github.io/-/qrcode/",
+      "verified": true,
+      "level": "M"
+    },
+    {
+      "version": 4,
+      "module_count": 33,
+      "error_level": "Q",
+      "pixels": "410x410",
+      "url": "https://lazy8870.github.io/-/qrcode/",
+      "output": "C:\\Users\\王\\Documents\\League of Learning\\gmail-web\\qrcode\\examples\\levels\\qr_Q.png",
+      "file_size": 2227,
+      "decoded_content": "https://lazy8870.github.io/-/qrcode/",
+      "verified": true,
+      "level": "Q"
+    },
+    {
+      "version": 5,
+      "module_count": 37,
+      "error_level": "H",
+      "pixels": "450x450",
+      "url": "https://lazy8870.github.io/-/qrcode/",
+      "output": "C:\\Users\\王\\Documents\\League of Learning\\gmail-web\\qrcode\\examples\\levels\\qr_H.png",
+      "file_size": 2432,
+      "decoded_content": "https://lazy8870.github.io/-/qrcode/",
+      "verified": true,
+      "level": "H"
+    }
+  ],
+  "finished_at": "2026-11-13T04:50:19+08:00"
+}
