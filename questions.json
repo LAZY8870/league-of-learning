@@ -1,0 +1,85 @@
+{
+  "chapter": "自動控制 - 頻域模型與轉移函數",
+  "questions": [
+    {
+      "id": "Q101",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "在零初始條件下，微分方程 dy(t)/dt + 3y(t) = x(t) 的轉移函數 Y(s)/X(s) 為何？",
+      "answer": "1 / (s + 3)",
+      "death_replay": "對微分方程取拉氏轉換得到 sY(s) + 3Y(s) = X(s)，提出 Y(s) 後移項即可得到 Y(s)/X(s) = 1 / (s + 3)。"
+    },
+    {
+      "id": "Q102",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 19）質量 M = 2 kg、阻尼 D = 4 N·s/m、彈簧 K = 5 N/m 的單自由度平移機械系統，其系統特徵方程式 (Denominator of Transfer Function) 為何？",
+      "answer": "2s^2 + 4s + 5",
+      "death_replay": "平移機械系統的阻抗公式為 Ms^2 + Ds + K，直接代入數值可得 2s^2 + 4s + 5。"
+    },
+    {
+      "id": "Q103",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 1a）單位階梯函數 u(t) 的拉式轉換 F(s) 為何？",
+      "answer": "1 / s",
+      "death_replay": "依據標準拉氏轉換表，L{u(t)} = 1 / s。"
+    },
+    {
+      "id": "Q104",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 1b）時間函數 t*u(t) 的拉式轉換 F(s) 為何？",
+      "answer": "1 / s^2",
+      "death_replay": "斜坡函數 t*u(t) 的拉氏轉換結果為 1 / s^2。"
+    },
+    {
+      "id": "Q105",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 1c）函數 sin(ωt)u(t) 的拉式轉換 F(s) 為何？",
+      "answer": "ω / (s^2 + ω^2)",
+      "death_replay": "正弦函數 sin(ωt) 的標準拉氏轉換公式即為 ω / (s^2 + ω^2)。"
+    },
+    {
+      "id": "Q106",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 1d）函數 cos(ωt)u(t) 的拉式轉換 F(s) 為何？",
+      "answer": "s / (s^2 + ω^2)",
+      "death_replay": "餘弦函數 cos(ωt) 的標準拉氏轉換公式即為 s / (s^2 + ω^2)。"
+    },
+    {
+      "id": "Q107",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 2a）指數衰減正弦函數 e^(-at)*sin(ωt)u(t) 的拉式轉換 F(s) 為何？",
+      "answer": "ω / [(s + a)^2 + ω^2]",
+      "death_replay": "利用頻域平移定理，將 sin(ωt) 轉換式中的 s 替換為 (s + a) 即可。"
+    },
+    {
+      "id": "Q108",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "在頻域模型分析中，計算轉移函數 G(s) 時，對系統初始條件（Initial Conditions）的假設為何？",
+      "answer": "假設所有初始條件皆為零 (Zero initial conditions)",
+      "death_replay": "轉移函數的定義為零初始條件下，輸出拉氏轉換與輸入拉氏轉換的比值。"
+    },
+    {
+      "id": "Q109",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "（題目 8a）若轉移函數 G(s) = X(s)/F(s) = 10 / (s^2 + 7s + 80)，其對應微分方程右側（輸入項 f(t) 的係數）為何？",
+      "answer": "10",
+      "death_replay": "交叉相乘可得 (s^2 + 7s + 80)X(s) = 10F(s)，因此對應時域微分方程右側為 10f(t)。"
+    },
+    {
+      "id": "Q110",
+      "level": 1,
+      "level_name": "簡單例題",
+      "question": "平移機械系統中，質量 M、黏滯阻尼 D、彈簧 K 轉換至 s 域的力阻抗（Mechanical Impedance）分別為何？",
+      "answer": "M*s^2, D*s, K",
+      "death_replay": "質量受力與加速度成正比 (Ms^2)，阻尼與速度成正比 (Ds)，彈簧與位移成正比 (K)。"
+    }
+  ]
+}
